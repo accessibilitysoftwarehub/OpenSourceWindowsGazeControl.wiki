@@ -1,0 +1,1 @@
+[FSM explained nicely](http://gameprogrammingpatterns.com/state.html)
