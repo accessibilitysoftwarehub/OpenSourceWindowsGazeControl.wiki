@@ -24,3 +24,4 @@
 * **EyeTracker SDK's**
     * **[Tobii EyeX](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/EyeTracker-SDK's#tobii-eyex)**
     * **[Eye Tribe Tracker Pro](https://github.com/OtagoPolytechnicAccessabilitySotwareHub/OpenSourceWindowsGazeControl/wiki/Eye-Tribe-Tracker-Pro)**
+    * **[Mygaze Eye Tracker](https://github.com/OtagoPolytechnicAccessabilitySotwareHub/OpenSourceWindowsGazeControl/wiki/Mygaze-Eye-Tracker)**
