@@ -11,12 +11,9 @@
         * **[PointSmoother](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#pointsmoother-)**
         * **[ScrollControl](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#scrollcontrol-)**
         * **[ShortcutKeyWorker](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#shortcutkeyworker)**
-        * **[VirtualMouse]
-(https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
-        * **[ZoomLens]
-(https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#zoomlens-)**
-        * **[StateManager]
-(https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#statemanager-)**
+        * **[VirtualMouse](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
+        * **[ZoomLens](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#zoomlens-)**
+        * **[StateManager](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#statemanager-)**
 
 
     * **[External Libraries](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
