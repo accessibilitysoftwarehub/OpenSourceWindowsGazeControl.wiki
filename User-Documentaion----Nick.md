@@ -26,13 +26,16 @@
 
 * Fixation Time Length
 * Fixation Time Out
-* AutoStart
+* AutoStart  
+When the Auto-start box is fully white then Auto-start is enabled and will start when your computer is turned on.
 
 ### Zoom Settings
 ![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
 
-* Zoom Window Size
-* Zoom in Amount
+* Zoom Window Size  
+The Size of the Window that appears when one of the Clicks is activated.
+* Zoom in Amount  
+The amount the window zooms in on the selected point.
 
 ### Shortcut Settings
 ![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
@@ -47,4 +50,5 @@ Explantion
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
 
-* Cross-Hair Type
+* Cross-Hair Type  
+Changes the Cross-Hair used when one of the clicks is selected.
