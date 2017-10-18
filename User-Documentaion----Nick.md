@@ -2,6 +2,7 @@
 
 ![Demo Video](https://i.imgur.com/jFg8JNx.png)
 
+# User Interface
 ![](https://i.imgur.com/jUa5fMw.png)
 
 1. Right Click  
@@ -17,3 +18,21 @@
 
 6. Settings  
    Fixating your gaze on Settings will open up the settings window.
+
+# Settings
+### General Settings
+
+![General Settings](https://i.imgur.com/nXDJv4E.png)
+
+### Zoom Settings
+![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
+
+### Shortcut Settings
+![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
+
+### Rearrange Settings
+![Rearrange Settings](https://i.imgur.com/Dj5BcB2.png)
+
+### Cross-Hair Settings
+![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
+
