@@ -38,7 +38,7 @@ When the Auto-start box is completely white then Auto-start is enabled and the p
 ![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
 
 * Zoom Window Size  
-The Size of the Window that appears when one of the Clicks is activated.
+The Size of the Window that appears when one of the click tasks is activated.
 * Zoom in Amount  
 The amount the window zooms in on the selected point.
 
@@ -57,4 +57,4 @@ All of the Functions are able to be moved or removed. Settings however cannot be
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
 
 * Cross-Hair Type  
-Allows you to select from a range of Cross-Hairs, the Cross-Hair appears when one of the clicks is selected.
+Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the click tasks is selected.
