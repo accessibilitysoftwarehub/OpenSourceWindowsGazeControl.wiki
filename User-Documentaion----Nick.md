@@ -2,7 +2,7 @@
 [Wiki Images 2](https://imgur.com/a/Jfl5p)
 
 # GazeToolBar
-
+This software allows you to fully control a Windows computer using only your eyes and a low-cost eye tracker. The gaze only interaction is achieved using a two-step process by which you select a desired task (left mouse click, right mouse click, scrolling, etc.) by gazing at a gaze reactive taskbar on the border of the computer screen. The software also allows the augmentation of the system via accessibility switches to speed up interaction.
 
 ![Demo Video](https://i.imgur.com/jFg8JNx.png)
 
