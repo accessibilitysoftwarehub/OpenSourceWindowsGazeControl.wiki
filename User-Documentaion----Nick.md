@@ -7,13 +7,13 @@
 ![](https://i.imgur.com/jUa5fMw.png)
 
 1. Right Click  
-   Fixating your gaze on Right Click Will allow the user to look at something on the screen, a zoomed in window will appear and you can then right click on something by looking at it.
+   Fixating your gaze on Right Click will allow the you to look at something on the screen, a window will appear which has magnified an area and you can then right click on something by looking at it.
 2. Left Click  
-   Fixating your gaze on Left Click Will allow the user to look at something on the screen, a zoomed in window will appear and you can then Left click on something by looking at it.
+   Fixating your gaze on Left Click will allow the you to look at something on the screen, a window will appear which has magnified an area and you can then Left click on something by looking at it.
 3. Double Left Click  
-   Fixating your gaze on Double Left Click Will allow the user to look at something on the screen, a zoomed in window will appear and you can then Double Left click on something by looking at it.
+   Fixating your gaze on Double Left Click will allow the user to look at something on the screen, a window will appear which has magnified an area and you can then Double Left click on something by looking at it.
 4. Scroll  
-   Fixating your gaze on Scroll will allow the user to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
+   Fixating your gaze on Scroll will allow the you to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
 5. KeyBoard  
    Fixating your gaze on KeyBoard will cause a Keyboard to appear on the screen, This Keyboard is gaze reactive.
 
@@ -27,7 +27,7 @@
 * Fixation Time Length
 * Fixation Time Out
 * AutoStart  
-When the Auto-start box is fully white then Auto-start is enabled and will start when your computer is turned on.
+When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
 
 ### Zoom Settings
 ![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
@@ -52,4 +52,4 @@ All of the Functions are able to be moved or removed. Settings however cannot be
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
 
 * Cross-Hair Type  
-Changes the Cross-Hair used when one of the clicks is selected.
+Allows you to select from a range of Cross-Hairs, the Cross-Hair appears when one of the clicks is selected.
