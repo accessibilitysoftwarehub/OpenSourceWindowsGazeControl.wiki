@@ -40,12 +40,13 @@ The amount the window zooms in on the selected point.
 ### Shortcut Settings
 ![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
 
-Explantion
+Allows you to use a input switch to activate one of the Gaze-toolbar functions.
 
 ### Rearrange Settings
 ![Rearrange Settings](https://i.imgur.com/Dj5BcB2.png)
 
-Explantion
+Allows you to Rearrange the layout of the Gaze-Toolbar functions as you wish.
+All of the Functions are able to be moved or removed. Settings however cannot be removed.
 
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
