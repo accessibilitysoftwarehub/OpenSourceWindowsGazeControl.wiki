@@ -2,7 +2,8 @@
 [Wiki Images 2](https://imgur.com/a/Jfl5p)
 
 # GazeToolBar
-This software allows you to fully control a Windows computer using only your eyes and a low-cost eye tracker. The gaze only interaction is achieved using a two-step process by which you select a desired task (left mouse click, right mouse click, scrolling, etc.) by gazing at a gaze reactive taskbar on the border of the computer screen. The software also allows the augmentation of the system via accessibility switches to speed up interaction.
+This software allows you to fully control a Windows computer using only your eyes and a low-cost eye tracker. The gaze only interaction is achieved using a two-step process by which you select a desired task (left mouse click, right mouse click, scrolling, etc.) by gazing at a gaze reactive taskbar on the border of the computer screen. The software also allows the augmentation of the system via accessibility switches to speed up interaction.  
+The entire GazeToolBar is gaze reactive.
 
 ![Demo Video](https://i.imgur.com/jFg8JNx.png)
 
@@ -10,13 +11,13 @@ This software allows you to fully control a Windows computer using only your eye
 ![](https://i.imgur.com/jUa5fMw.png)
 
 1. Right Click  
-   Fixating your gaze on Right Click will allow the you to look at something on the screen, a window will appear which has magnified an area and you can then right click on something by looking at it.
+   Fixating your gaze on Right Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then right click by looking at your desired location.
 2. Left Click  
-   Fixating your gaze on Left Click will allow the you to look at something on the screen, a window will appear which has magnified an area and you can then Left click on something by looking at it.
+   Fixating your gaze on Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Left click by looking at your desired location.
 3. Double Left Click  
-   Fixating your gaze on Double Left Click will allow the user to look at something on the screen, a window will appear which has magnified an area and you can then Double Left click on something by looking at it.
+   Fixating your gaze on Double Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Double Left click by looking at your desired location.
 4. Scroll  
-   Fixating your gaze on Scroll will allow the you to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
+   Fixating your gaze on Scroll will allow you to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
 5. KeyBoard  
    Fixating your gaze on KeyBoard will cause a Keyboard to appear on the screen, This Keyboard is gaze reactive.
 
