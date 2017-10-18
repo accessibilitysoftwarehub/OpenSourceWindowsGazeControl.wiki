@@ -1,5 +1,6 @@
 * **[Information for Dev's](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
     * **[Creating GazeToolBar Installer](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Creating-and-install-package)**
+    * **[Creating New Settings Page](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-New-Settings-Page)**
 
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
