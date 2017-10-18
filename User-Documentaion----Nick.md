@@ -22,14 +22,22 @@
 
 # Settings
 ### General Settings
-
 ![General Settings](https://i.imgur.com/nXDJv4E.png)
+
+* Fixation Time Length
+* Fixation Time Out
+* AutoStart
 
 ### Zoom Settings
 ![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
 
+* Zoom Window Size
+* Zoom in Amount
+
 ### Shortcut Settings
 ![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
+
+
 
 ### Rearrange Settings
 ![Rearrange Settings](https://i.imgur.com/Dj5BcB2.png)
@@ -37,3 +45,4 @@
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
 
+* Cross-Hair Type
