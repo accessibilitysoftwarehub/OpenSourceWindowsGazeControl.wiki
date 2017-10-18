@@ -37,10 +37,12 @@
 ### Shortcut Settings
 ![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
 
-
+Explantion
 
 ### Rearrange Settings
 ![Rearrange Settings](https://i.imgur.com/Dj5BcB2.png)
+
+Explantion
 
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
