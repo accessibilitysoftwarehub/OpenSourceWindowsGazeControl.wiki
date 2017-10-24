@@ -1,4 +1,4 @@
-* **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)
+* **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)**
 
 * **[Information for Dev's](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
     * **[Creating GazeToolBar Installer](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Creating-and-install-package)**
