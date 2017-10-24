@@ -1,7 +1,7 @@
 * **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)**
 
 * **[Information for Dev's](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
-    * **[Creating GazeToolBar Installer](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Creating-and-install-package)**
+    * **[Creating GazeToolBar Installer](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-Installer-for-the-GazeToolBar)**
     * **[Creating New Settings Page](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-New-Settings-Page)**
     * **[Creating New Gaze Reactive Button](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-a-Gaze-Reactive-Button)**
 
