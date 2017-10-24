@@ -6,10 +6,10 @@ This software allows you to fully control a Windows computer using only your eye
   
 The entire GazeToolBar is gaze reactive.
 
-![Demo Video](https://i.imgur.com/jFg8JNx.png)
+![Demo Video](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/VideoPlaceHolder.png)
 
 # User Interface
-![](https://i.imgur.com/jUa5fMw.png)
+![](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Text.png)
 
 1. Right Click  
    Fixating your gaze on Right Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then right click by looking at your desired location.
@@ -27,7 +27,7 @@ The entire GazeToolBar is gaze reactive.
 
 # Settings
 ### General Settings
-![General Settings](https://i.imgur.com/nXDJv4E.png)
+![General Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_GeneralSettings.png)
 
 * Fixation Time Length
 * Fixation Time Out
@@ -35,7 +35,7 @@ The entire GazeToolBar is gaze reactive.
 When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
 
 ### Zoom Settings
-![Zoom Settings](https://i.imgur.com/zRGWxqo.png)
+![Zoom Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ZoomSettings.png)
 
 * Zoom Window Size  
 The Size of the Window that appears when one of the click tasks is activated.
@@ -43,18 +43,18 @@ The Size of the Window that appears when one of the click tasks is activated.
 The amount the window zooms in on the selected point.
 
 ### Shortcut Settings
-![Shortcut Settings](https://i.imgur.com/nOauhPr.png)
+![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ShortCutSettings.png)
 
 Allows you to use a input switch to activate one of the Gaze-toolbar functions.
 
 ### Rearrange Settings
-![Rearrange Settings](https://i.imgur.com/Dj5BcB2.png)
+![Rearrange Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_RearrangeSettings.png)
 
 Allows you to Rearrange the layout of the Gaze-Toolbar functions as you wish.
 All of the Functions are able to be moved or removed. Settings however cannot be removed.
 
 ### Cross-Hair Settings
-![Cross-Hair Settings](https://i.imgur.com/sHGJO23.png)
+![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_CrosshairSetttings.png)
 
 * Cross-Hair Type  
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the click tasks is selected.
