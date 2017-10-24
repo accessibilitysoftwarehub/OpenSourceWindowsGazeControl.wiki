@@ -10,14 +10,23 @@ The entire GazeToolBar is gaze reactive.
 
 1. Right Click  
    Fixating your gaze on Right Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then right click by looking at your desired location.
+![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
+
 2. Left Click  
    Fixating your gaze on Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Left click by looking at your desired location.
+![Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/LeftClick.gif)
+
 3. Double Left Click  
    Fixating your gaze on Double Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Double Left click by looking at your desired location.
+![Double Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/DoubleLeftClick.gif)
+
 4. Scroll  
    Fixating your gaze on Scroll will allow you to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
+![Scroll Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/Scroll.gif)
+
 5. KeyBoard  
    Fixating your gaze on KeyBoard will cause a Keyboard to appear on the screen, This Keyboard is gaze reactive.
+![Keyboard Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/KeyBoard.gif)
 
 6. Settings  
    Fixating your gaze on Settings will open up the settings window.
