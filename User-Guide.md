@@ -44,7 +44,9 @@ The User Interface is where you are going to spend the bulk of your time, allowi
 
 # Settings
 ### General Settings
-![General Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_GeneralSettings.png)
+![General Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_GeneralSettings.png)  
+
+The most core features of the GazeToolBar, allows you to change the time it takes to fixate 
 
 * Fixation Time Length
 * Fixation Time Out
