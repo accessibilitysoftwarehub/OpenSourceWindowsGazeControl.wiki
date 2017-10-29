@@ -48,7 +48,8 @@ The User Interface is where you are going to spend the bulk of your time, allowi
 
 The most core features of the GazeToolBar, allows you to change the time it takes to fixate 
 
-* Fixation Time Length
+* Fixation Time Length  
+The time it takes for you to select by fixating on something.
 * Fixation Time Out
 * AutoStart  
 When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
