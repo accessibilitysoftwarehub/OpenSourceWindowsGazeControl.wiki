@@ -3,6 +3,8 @@ This software allows you to fully control a Windows computer using only your eye
   
 The entire GazeToolBar is gaze reactive.
 
+The eye tracker is designed to work with glasses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you face any issues.
+
 # Getting Started
 1. Install the eye tracker and download the eye tracker software to your computer.
 2. Configure your eye tracker with its software.
