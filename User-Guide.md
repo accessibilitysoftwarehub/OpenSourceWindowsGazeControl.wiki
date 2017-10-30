@@ -24,15 +24,15 @@ The User Interface is where you are going to spend the bulk of your time, allowi
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
-   Fixating your gaze on Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Left click by looking at your desired location.
+   Fixating your gaze on the Left Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained left click acquisition of your target.
 ![Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/LeftClick.gif)
 
 3. Double Left Click  
-   Fixating your gaze on Double Left Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then Double Left click by looking at your desired location.
+   Fixating your gaze on the Double Left Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained double left click acquisition of your target.
 ![Double Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/DoubleLeftClick.gif)
 
 4. Scroll  
-   Fixating your gaze on Scroll will allow you to look at something on the screen, You will then be able to scroll up and down the page by looking at the top or bottom of the screen.
+   Fixating your gaze on Scroll will allow you to fixate on a target on the screen, Which will then allow you to scroll up and down the page by looking at the top or bottom of the screen.
 ![Scroll Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/Scroll.gif)
 
 5. KeyBoard  
@@ -50,7 +50,6 @@ The most core features of the GazeToolBar, allows you to change the time it take
 
 * Fixation Time Length  
 The time it takes for you to select by fixating on something.
-* Fixation Time Out
 * AutoStart  
 When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
 
