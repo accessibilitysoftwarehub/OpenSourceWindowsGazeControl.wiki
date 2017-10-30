@@ -20,7 +20,7 @@ The User Interface is where you are going to spend the bulk of your time, allowi
 ![](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Text.png)
 
 1. Right Click  
-   Fixating your gaze on Right Click will allow you to look at something on the screen, a window will appear which has magnified an area and you can then right click by looking at your desired location.
+   Fixating your gaze on the Right Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained right click acquisition of your target.
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
