@@ -9,6 +9,10 @@ The GazeToolBar allows you to control a Windows computer using only your eyes an
 
 * The eye tracker is designed to work with glasses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you have any issues.
 
+# Demo
+![Demo Video](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/VideoPlaceHolder.png)
+
+
 # Getting Started
 1. Install the eye tracker and [download](https://tobiigaming.com/getstarted/) the eye tracker software to your computer.
 2. Configure your eye tracker with its software.
@@ -16,8 +20,6 @@ The GazeToolBar allows you to control a Windows computer using only your eyes an
 ![Creating a Profile](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/CreateingAProfile.gif)
 4. Download the [GazeToolBar](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/releases) and install it.
 5. Run the GazeToolBar.
-
-![Demo Video](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/VideoPlaceHolder.png)
 
 # User Interface
 The User Interface is where you are going to spend the bulk of your time, allowing you to access and use your computer with gaze control.  
