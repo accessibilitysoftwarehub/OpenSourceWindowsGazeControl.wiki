@@ -1,6 +1,6 @@
 # GazeToolBar
 ![GazeToolBar Image](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Outlined.png)
-The aim of this software is to make it IT accessible to those who cannot use computers in conventional ways (e.g. Those who can't use a mouse and keyboard). Traditionally these technologies come with a hefty price tag. We are looking to change that with our open-source software.
+The aim of this software is to make IT accessible to those who cannot use computers in conventional ways (e.g. Those who can't use a mouse and keyboard). Traditionally these technologies come with a hefty price tag. We are looking to change that with our open-source software.
 
 The GazeToolBar allows you to control a Windows computer using only your eyes and a low-cost [eye tracker](https://tobiigaming.com/products/).
   
