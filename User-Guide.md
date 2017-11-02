@@ -19,10 +19,11 @@ The eye tracker is designed to work with glasses but you may find varying result
 # User Interface
 The User Interface is where you are going to spend the bulk of your time, allowing you to access and use your computer with gaze control.  
 
+You can control your computer using gaze control by following a two step procedure. First, you  gaze select a control task (Left Click, Double Left Click, Right Click) on the GazeToolBar. Second, you focus on your target until a magnified window appears on top of the user interface where you can complete the fine grained acquisition of your target.
 ![](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Text.png)
 
 1. Right Click  
-   Fixating your gaze on the Right Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained right click acquisition of your target.
+   Focusing your gaze on the Right Click action of the GazeToolBar will allow you to focus on a target on the screen and generate a right click action on it. This is achieved through a which will trigger a magnified window on top of the user interface where you can  complete the fine grained right click acquisition of your target.
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
