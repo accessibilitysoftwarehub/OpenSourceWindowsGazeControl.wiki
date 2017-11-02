@@ -12,7 +12,7 @@ The eye tracker is designed to work with glasses but you may find varying result
 3. Create a profile and calibrate the eye tracker so it knows exactly where you are looking.
 ![Creating a Profile](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/CreateingAProfile.gif)
 4. Download the [GazeToolBar](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/releases) and install it.
-5. Run the GazeToolBar, your good to go.
+5. Run the GazeToolBar.
 
 ![Demo Video](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/VideoPlaceHolder.png)
 
