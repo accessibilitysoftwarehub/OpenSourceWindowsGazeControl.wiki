@@ -1,10 +1,13 @@
 # GazeToolBar
 ![GazeToolBar Image](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Outlined.png)
-This software allows you to fully control a Windows computer using only your eyes and a low-cost [eye tracker](https://tobiigaming.com/products/). The gaze only interaction is achieved using a two-step process by which you select a desired task (left mouse click, right mouse click, scrolling, etc.) by gazing at a gaze reactive toolbar on the border of the computer screen. The software also allows the augmentation of the system via accessibility switches to speed up interaction.  
-  
-The entire GazeToolBar is gaze reactive.
+The aim of this software is to make it IT accessible to those who cannot use computers in convecntial ways (e.g. Those who can't use a mouse and keyboard). Traditionally these technoligies come with a hefty price tag. We are looking to change that with our open-source software.
 
-The eye tracker is designed to work with glasses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you face any issues.
+The GazeToolBar allows you to control a Windows computer using only your eyes and a low-cost [eye tracker](https://tobiigaming.com/products/).
+  
+### Notes
+* Mac and Linux are not supported.
+
+* The eye tracker is designed to work with glasses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you face any issues.
 
 # Getting Started
 1. Install the eye tracker and [download](https://tobiigaming.com/getstarted/) the eye tracker software to your computer.
