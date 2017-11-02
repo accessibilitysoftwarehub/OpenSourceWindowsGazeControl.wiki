@@ -22,7 +22,7 @@ The GazeToolBar allows you to control a Windows computer using only your eyes an
 # User Interface
 The User Interface is where you are going to spend the bulk of your time, allowing you to access and use your computer with gaze control.  
 
-You can control your computer using gaze control by following a two step procedure. First, you  gaze select a control task (Left Click, Double Left Click, Right Click) on the GazeToolBar. Second, you focus on your target until a magnified window appears on top of the user interface where you can complete the fine grained acquisition of your target.
+You can control your computer using gaze control by following a two step procedure. First, you  gaze select a control task (Left Click, Double Left Click, Right Click) on the GazeToolBar. Second, you focus on your target until a magnified window appears on top of the user interface where you can complete the fine grained acquisition of your target.  
 ![](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Text.png)
 
 1. Right Click  
