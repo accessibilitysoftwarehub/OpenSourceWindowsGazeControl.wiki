@@ -28,7 +28,7 @@ You can control your computer using gaze control by following a two step procedu
 ![](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_Text.png)
 
 1. Right Click  
-   Focusing your gaze on the Right Click action of the GazeToolBar will allow you to focus on a target on the screen and generate a right click action on it. This is achieved through a which will trigger a magnified window on top of the user interface where you can  complete the fine grained right click acquisition of your target.
+   Focusing your gaze on the Right Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately right click by looking at your target.
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
@@ -36,11 +36,11 @@ You can control your computer using gaze control by following a two step procedu
 ![Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/LeftClick.gif)
 
 3. Double Left Click  
-   Fixating your gaze on the Double Left Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained double left click acquisition of your target.
+   Focusing your gaze on the Double Left Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately double left click by looking at your target.
 ![Double Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/DoubleLeftClick.gif)
 
 4. Scroll  
-   Fixating your gaze on Scroll will allow you to fixate on a target on the screen, Which will then allow you to scroll up and down the page by looking at the top or bottom of the screen.
+   Focusing your gaze on the Scroll action of the GazeToolBar will allow you to focus on a target, this will then allow you to scroll up and down the page by looking near the edges of the screen.
 ![Scroll Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/Scroll.gif)
 
 5. KeyBoard  
