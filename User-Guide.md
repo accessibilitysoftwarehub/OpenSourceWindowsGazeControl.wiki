@@ -30,7 +30,7 @@ You can control your computer using gaze control by following a two step procedu
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
-   Fixating your gaze on the Left Click action will allow you to fixate on a target on the screen, which will trigger a magnified window on top of the user interface where you can complete the fine grained left click acquisition of your target.
+   Focusing your gaze on the Left Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately left click by looking at your target.
 ![Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/LeftClick.gif)
 
 3. Double Left Click  
