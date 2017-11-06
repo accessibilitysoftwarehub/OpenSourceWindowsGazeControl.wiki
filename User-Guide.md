@@ -30,19 +30,19 @@ The GazeToolBar is what allows you to access and use your computer with gaze con
 You can control your computer using gaze control by following a two step procedure. First, you  gaze select a control task (Left Click, Double Left Click, Right Click) on the GazeToolBar. Second, you focus on your target on the user interface until a magnified window appears on top of the user interface where you can complete the fine grained acquisition of your target.  
 
 1. Right Click  
-   Focusing your gaze on the Right Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately right click by looking at your target.
+   Focusing your gaze on the Right Click action of the GazeToolBar will allow you to next focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately right click by looking at your target.
 ![Right Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/RightClick.gif)
 
 2. Left Click  
-   Focusing your gaze on the Left Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately left click by looking at your target.
+   Focusing your gaze on the Left Click action of the GazeToolBar will allow you to next focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately left click by looking at your target.
 ![Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/LeftClick.gif)
 
 3. Double Left Click  
-   Focusing your gaze on the Double Left Click action of the GazeToolBar will allow you to focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately double left click by looking at your target.
+   Focusing your gaze on the Double Left Click action of the GazeToolBar will allow you to next focus on a target, this will then trigger a magnified window on top of the user interface where you can more accurately double left click by looking at your target.
 ![Double Left Click Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/DoubleLeftClick.gif)
 
 4. Scroll  
-   Focusing your gaze on the Scroll action of the GazeToolBar will allow you to focus on a target, this will then allow you to scroll up and down the page by looking near the edges of the screen.
+   Focusing your gaze on the Scroll action of the GazeToolBar will allow you to next focus on a target, this will then allow you to scroll up and down the page by looking near the edges of the screen.
 ![Scroll Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/Scroll.gif)
 
 5. KeyBoard  
