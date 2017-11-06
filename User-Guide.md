@@ -7,7 +7,7 @@ The GazeToolBar allows you to control a Windows computer using only your eyes an
 ### Notes
 * Mac and Linux are not supported.
 
-* The eye tracker is designed to work with glasses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you have any issues.
+* The eye tracker is designed to work with glasses and contact lenses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you have any issues.
 
 # Demo
 ![Demo Video](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/VideoPlaceHolder.png)
