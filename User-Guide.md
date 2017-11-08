@@ -82,7 +82,7 @@ The amount the window zooms in when a task is activated.
 ### Shortcut Settings
 ![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ShortCutSettings.png)
 
-Allows you to use a input switch to activate one of the Gaze-toolbar functions.  
+Allows you to use an input switch to activate one of the Gaze-toolbar functions.  
 The microphone is slightly different meaning a switch can be assigned to turn it on and off.
 
 ### Rearrange Settings
@@ -97,5 +97,5 @@ The Microphone by default is not added to the the Toolbar.
 
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected.
 * Feedback  
-When selected only displays the cross hair when a target has been selected.
+When selected only displays the cross hair when a action has been selected.
 
