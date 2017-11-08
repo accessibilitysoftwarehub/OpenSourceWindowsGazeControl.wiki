@@ -71,7 +71,7 @@ The zoom settings of the GazeToolBar, allow you to change the settings for the z
 * Zoom Window Size  
 The Size of the Window that appears when one of the click tasks is activated.
 * Zoom in Amount  
-The amount the window zooms in on the selected point.
+The amount the window zooms in when a task is activated.
 
 ### Shortcut Settings
 ![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ShortCutSettings.png)
