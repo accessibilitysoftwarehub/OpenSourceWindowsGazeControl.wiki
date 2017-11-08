@@ -60,8 +60,14 @@ The most core features of the GazeToolBar, allows you to change the time it take
 
 * Fixation Time Length  
 The time it takes for you to select by fixating on something.
+* Fixation Time Out
+Still dont actually know what this does.
+* Default Settings
+Returns all the settings to default.
 * AutoStart  
 When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
+* Sticky Left Click
+
 
 ### Zoom Settings
 ![Zoom Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ZoomSettings.png)  
