@@ -60,11 +60,11 @@ The most core features of the GazeToolBar, allows you to change the time it take
 * Fixation Time Length  
 The time it takes for you to select by fixating on something.
 * Fixation Time Out  
-Still dont actually know what this does.
+The time it takes to cancel an action when not looking at the screen.
 * Default Settings  
 Returns all the settings to default.
 * AutoStart  
-When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
+When selected Auto-start is enabled and the GazeToolBar will start when your computer turns on.
 * Sticky Left Click  
 When selected the Left Click task stays activated, very useful for navigating.
 
