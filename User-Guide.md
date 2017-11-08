@@ -67,6 +67,7 @@ Returns all the settings to default.
 * AutoStart  
 When the Auto-start box is completely white then Auto-start is enabled and the program will start when your computer is turned on.
 * Sticky Left Click
+When selected the Left Click task stays activated, very useful for navigating.
 
 
 ### Zoom Settings
