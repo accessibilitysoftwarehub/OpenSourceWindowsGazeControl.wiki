@@ -83,8 +83,9 @@ Allows you to use a input switch to activate one of the Gaze-toolbar functions.
 
 Allows you to Rearrange the layout of the Gaze-Toolbar functions as you wish.
 All of the Functions are able to be moved or removed. Settings however cannot be removed.
+The Microphone by default is not added to the the Toolbar.
 
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_CrosshairSetttings.png)
 
-Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the click tasks is selected.
+Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected.
