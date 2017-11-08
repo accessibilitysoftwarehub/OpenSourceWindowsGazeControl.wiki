@@ -89,3 +89,6 @@ The Microphone by default is not added to the the Toolbar.
 ![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_CrosshairSetttings.png)
 
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected.
+* Feedback  
+When selected only displays the cross hair when a target has been selected.
+
