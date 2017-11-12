@@ -70,6 +70,8 @@ This is where the actions are done, it will check what the current `SystemFlags.
 
 ***
 
+Other methods used:
+
 * `CreateMagnifier()`
 
 This returns a new magnifier that will be used for fine-grained selection, currently the default is  `ZoomMagnifierCentered`, which puts the magnifier in the middle of the screen.
