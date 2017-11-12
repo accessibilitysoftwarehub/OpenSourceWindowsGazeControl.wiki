@@ -14,7 +14,7 @@
         * **[ShortcutKeyWorker](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#shortcutkeyworker)**
         * **[VirtualMouse](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
         * **[ZoomLens](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#zoomlens-)**
-        * **[StateManager](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#statemanager-)**
+        * **[StateManager](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/State-Manager)**
 
 
     * **[External Libraries](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
