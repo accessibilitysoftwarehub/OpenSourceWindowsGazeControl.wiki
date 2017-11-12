@@ -13,38 +13,6 @@ During instantiation a canvas is referenced the object that instantiates it, thi
 Once all set up, the DrawHighlight method is called by the owning object to draw the highlight over the top of the passed in canvas. 
 
 <br>
-
-----
-
-### GazeHighLightShaderFactory [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#gazehighlightshaderfactory)  
-<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/GazeHighlightShaderFactory.PNG" align="right">
-
-**Purpose** Instantiate different GazeHighlight Shaders, for the GazeHighlight class to draw with.
-
-
-**How it works** An EHighlightShader enum is passed into the CreateShader method this is checked with a switch statement and the appropriate GazeHighlightShader is instantiated and passed back.
-
-<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ShaderEnum.PNG" align="right">
-<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/rtogShader.PNG" align="right">
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
----
-
-### IGazeHighlightShader [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#igazehighlightshader)  
-<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/IGazeHighlightShader.PNG" align="right">
-
-**Purpose:** This outlines the requiments to create a shader that can be used by the GazeHightlightClass
-
-**Required Method**
-
-    SolidBrush GenerateBrush(int scalarValue, int transValue);
-
 ---
 
 ### CustomFixationDataStream [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#CustomFixationDataStream )
