@@ -67,3 +67,17 @@ This will update the crosshair location and make sure the fixation detection is 
 
 This is where the actions are done, it will check what the current `SystemFlags.actionToBePerformed` is and do the appropriate action.
 
+
+***
+
+* `CreateMagnifier()`
+
+This returns a new magnifier that will be used for fine-grained selection, currently the default is  `ZoomMagnifierCentered`, which puts the magnifier in the middle of the screen.
+
+* `RefreshZoom()`
+
+This creates a new magnifier, used when turning off magnifier to make sure it is no longer visible.
+
+* `EnterWaitState()`
+
+Utility method for settings the appropriate flags when changing into the `SystemState.Wait` state.
