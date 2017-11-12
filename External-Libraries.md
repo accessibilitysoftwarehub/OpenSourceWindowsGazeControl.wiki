@@ -15,3 +15,8 @@ We make our gaze toolbar form behave like taskbar, this require the knowledge of
 ### Newton json
 
 In order to save and load all the settings, we have chosen json as the format that we use. .net library also provide the facility to do this, however it is very hard to use, so we chose Newton json as prefered library. Here is the link http://www.newtonsoft.com/json
+
+### Karna.Magnification
+
+This is a C# wrapper for the windows magnification API, which is normally only available in C++. It is used to create the magnified areas on the screen for the user to make a fine-grained selection. It was made by Serhiy Perevoznyk
+ and can be found here: https://github.com/perevoznyk/karna-magnification
