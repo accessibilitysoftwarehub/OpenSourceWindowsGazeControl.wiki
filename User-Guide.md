@@ -97,5 +97,5 @@ The Microphone by default is not added to the the Toolbar.
 
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected.
 * Feedback  
-When selected only displays the cross hair when a action has been selected.
+When selected displays a crosshair after a action has been selected. When not selected only displays the crosshair once the zoom window has appeared.
 
