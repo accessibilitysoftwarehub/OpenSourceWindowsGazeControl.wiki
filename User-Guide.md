@@ -82,7 +82,7 @@ The amount the window zooms in when a task is activated.
 ### Shortcut Settings
 ![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ShortCutSettings.png)
 
-Allows you to specify a key that will activate an action.  
+Allows you to specify a key / switch that will activate an action.  
 The microphone is slightly different and intended to work with speech recognition software such as [dragon naturally speaking](https://www.nuance.com/dragon/business-solutions/accessibility-solutions-for-business.html), A key can be assigned to turn the software on and off.
 
 ### Rearrange Settings
