@@ -1,5 +1,5 @@
 ### Add new page to settings
-Each page in settings is a panel. To create a new page add a new panel and place all the pages content inside.
+Each page in settings is a panel. To create a new page add a new panel and place all the page's content inside.
 
 ### Showing settings panel
 To show a settings panel hide the current shown panel, set shownPanel as the panel to be shown and show shownPanel.
