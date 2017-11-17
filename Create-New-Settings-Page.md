@@ -11,6 +11,8 @@ Or right click one of the existing behavior maps and copy / paste it.
 
 You do not need to do anything to join the panel and behavior map but you will need to add the name of the panel to the SettingState enum, at the top of Settings.cs.
 
+For binding controls to a behavior map [Click Here](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-a-Gaze-Reactive-Button).
+
 ### Showing settings panel
 To show a settings panel pass the panel to the changePanel() method.
 
