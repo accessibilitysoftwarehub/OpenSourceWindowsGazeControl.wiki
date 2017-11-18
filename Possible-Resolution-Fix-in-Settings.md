@@ -2,6 +2,6 @@ When opening settings in small resolutions panels are resized and located to fit
 
 I don't have time to fix this issue.
 
-A possible  fix to this problem would be to just loop through each panels contents, checking if each containing item is bigger than it's parent panel. If any are shrink all content in the panel by a percentage. You shouldn't have to go through panels that only contain other panels, as these should already be resized.
+A possible  fix to this problem would be to just loop through each panels contents, checking if each containing item is bigger than it's parent panel. If any are shrink all content in the panel by a percentage, then check if any are bigger again. You shouldn't have to go through panels that only contain other panels, as these should already be resized.
 
 You could try to adapt one of the methods in ReletiveSize.cs to also work with buttons or create your own.
