@@ -45,7 +45,7 @@ You can control your computer using gaze control by following a two step procedu
 ![Scroll Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/Scroll.gif)
 
 5. KeyBoard  
-   Focusing your gaze on the KeyBoard action will cause a Keyboard to appear on the screen, This Keyboard is gaze reactive.
+   Focusing your gaze on the KeyBoard action will cause a Keyboard to appear on the screen, This Keyboard is controlled by focusing your gaze on the different keys.
 ![Keyboard Gif](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/KeyBoard.gif)
 
 6. Settings  
