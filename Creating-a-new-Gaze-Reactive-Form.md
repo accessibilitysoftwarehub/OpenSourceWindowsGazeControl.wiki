@@ -8,10 +8,10 @@ _Note: If you get a designer.cs in your BehavMap. Delete it as it will cause err
 reference "EyeXFramework.Forms"  
 add the private static variable "FormsEyeXHost eyeXHost"  
 and add a parameter for it in the constructor and initialize the variable with the passed in argument.  
-![NewPageInstruction1](https://imgur.com/sLLugt6)  
+![NewPageInstruction1](https://i.imgur.com/sLLugt6.png)  
 Open the designer .cs and scroll all the way down to the bottom
 add this line "private EyeXFramework.Forms.BehaviorMap bhavFORMMap;" rename it however you like.  
-![DesignerVariable](https://imgur.com/4a78TOK)  
+![DesignerVariable](https://i.imgur.com/4a78TOK.png)  
   
 **in the BehavMap**  
 reference "EyeXFramework.Forms"  
