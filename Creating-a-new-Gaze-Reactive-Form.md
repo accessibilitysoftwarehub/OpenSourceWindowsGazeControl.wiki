@@ -50,5 +50,5 @@ and add these line of code
 replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable after.  
 
 the setupMap() is typically used for controls that are persistent throughout the form.  
-The setupFORMMAP() is used for different panels in order to make the code cleaner, having different setup methods for different panels.  
+The setupFORMMAP() is used for different panels in order to make the code cleaner, having a different setup method for different panels.  
 The OnGazeChangeBTColour changes the backcolor of the button currently being looked at. 
