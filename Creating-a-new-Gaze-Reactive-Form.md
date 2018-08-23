@@ -4,7 +4,7 @@ for the second form name is the same as the first one but add ".BehavMap" at the
 example: form1.cs and form1.BehavMap.cs  
 _Note: If you get a designer.cs in your BehavMap. Delete it as it will cause errors_
   
-**in the original form **  
+**in the original form**  
 reference "EyeXFramework.Forms"  
 add the private static variable "FormsEyeXHost eyeXHost"  
 and add a parameter for it in the constructor and initialize the variable with the passed in argument.  
