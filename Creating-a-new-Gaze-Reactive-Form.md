@@ -46,7 +46,7 @@ and add these line of code
                 sentButton.BackColor = (e.HasGaze) ? Color.Red : Color.Black;
             }
         }`  
-![BhavMap](https://imgur.com/bxfmupS)  
+![BhavMap](https://i.imgur.com/bxfmupS.png)  
 replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable after.  
 
 the setupMap() is typically used for controls that are persistent throughout the form.  
