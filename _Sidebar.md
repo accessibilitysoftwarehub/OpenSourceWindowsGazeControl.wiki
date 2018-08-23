@@ -4,6 +4,7 @@
     * **[Creating GazeToolBar Installer](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-Installer-for-the-GazeToolBar)**
     * **[Creating New Settings Page](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-New-Settings-Page)**
     * **[Creating New Gaze Reactive Button](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Create-a-Gaze-Reactive-Button)**
+    * **[Creating New Gaze Reactive Form](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-new-Gaze-Reactive-Form)**
     * **[State Manager](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/State-Manager)**
     * **[Smoother](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Fixation-Smoother)**
     *  **[Classes](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes)**
