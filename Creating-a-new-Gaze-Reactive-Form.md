@@ -1,5 +1,6 @@
 To start off we need to make 2 new forms.  
 ![forms image](https://imgur.com/mYhw9DU)  
+[Imgur](https://i.imgur.com/bxfmupS.png)
 for the second form name is the same as the first one but add ".BehavMap" at the end  
 example: form1.cs and form1.BehavMap.cs  
 _Note: If you get a designer.cs in your BehavMap. Delete it as it will cause errors_
