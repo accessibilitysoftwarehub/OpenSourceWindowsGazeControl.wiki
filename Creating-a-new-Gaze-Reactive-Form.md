@@ -52,3 +52,11 @@ replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable aft
 the setupMap() is typically used for controls that are persistent throughout the form.  
 The setupFORMMAP() is used for different panels in order to make the code cleaner, having a different setup method for different panels.  
 The OnGazeChangeBTColour changes the backcolor of the button currently being looked at. 
+
+**In the bhavMapDesigner**
+open the initializecomponent method and you should add this line near the top  
+`this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`  
+resulting in the to something looking like  
+`this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));
+            this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`
