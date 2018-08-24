@@ -13,8 +13,17 @@ and call the method connectBehaveMap(); _this will create an error as we have no
 ![NewPageInstruction1](https://i.imgur.com/NQ6BJuV.png)  
 Open the designer .cs and scroll all the way down to the bottom
 add this line "private EyeXFramework.Forms.BehaviorMap bhavFORMMap;" rename it however you like.  
-[![DesignerVariable](https://i.imgur.com/4a78TOK.png)  ](https://i.imgur.com/4a78TOK.png)
+[![DesignerVariable](https://i.imgur.com/4a78TOK.png)  ](https://i.imgur.com/4a78TOK.png)  
   
+open the initializecomponent method and you should add these lines near the top  
+```
+this.components = new System.ComponentModel.Container();  
+System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));  
+this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);  
+```  
+Rename "ErrorWindow" on the 2nd line and "bhavErrorWindowMap" on the 3rd line according to your variable names  
+resulting in the to something looking like  
+[![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  ](https://i.imgur.com/OWxL1q7.png)
 **in the BehavMap**  
 reference "EyeXFramework.Forms"  
 delete the constructor  
@@ -56,14 +65,3 @@ replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable aft
 the setupMap() is typically used for controls that are persistent throughout the form.  
 The setupFORMMAP() is used for different panels in order to make the code cleaner, having a different setup method for different panels.  
 The OnGazeChangeBTColour changes the backcolor of the button currently being looked at. 
-
-**In the Original Forms Designer**  
-open the initializecomponent method and you should add these lines near the top  
-```
-this.components = new System.ComponentModel.Container();  
-System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));  
-this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);  
-```  
-Rename "ErrorWindow" on the 2nd line and "bhavErrorWindowMap" on the 3rd line according to your variable names
-resulting in the to something looking like  
-[![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  ](https://i.imgur.com/OWxL1q7.png)
