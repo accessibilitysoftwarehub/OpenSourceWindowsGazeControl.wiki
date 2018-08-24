@@ -17,7 +17,8 @@ add this line "private EyeXFramework.Forms.BehaviorMap bhavFORMMap;" rename it h
 reference "EyeXFramework.Forms"  
 delete the constructor  
 and add these line of code  
-`        int buttonClickDelay = 500;
+`
+        int buttonClickDelay = 500;
 
         private void connectBehaveMap()
         {
@@ -45,7 +46,8 @@ and add these line of code
             {
                 sentButton.BackColor = (e.HasGaze) ? Color.Red : Color.Black;
             }
-        }`  
+        }
+`  
 ![BhavMap](https://i.imgur.com/bxfmupS.png)  
 replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable after.  
 
