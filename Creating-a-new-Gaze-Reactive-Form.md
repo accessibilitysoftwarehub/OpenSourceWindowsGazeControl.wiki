@@ -57,7 +57,7 @@ the setupMap() is typically used for controls that are persistent throughout the
 The setupFORMMAP() is used for different panels in order to make the code cleaner, having a different setup method for different panels.  
 The OnGazeChangeBTColour changes the backcolor of the button currently being looked at. 
 
-**In the bhavMapDesigner**  
+**In the Original Forms Designer**  
 open the initializecomponent method and you should add this line near the top  
 `this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`  
 resulting in the to something looking like  
