@@ -23,7 +23,8 @@ this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);
 ```  
 Rename "ErrorWindow" on the 2nd line and "bhavErrorWindowMap" on the 3rd line according to your variable names  
 resulting in the to something looking like  
-[![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  ](https://i.imgur.com/OWxL1q7.png)
+[![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  ](https://i.imgur.com/OWxL1q7.png)  
+  
 **in the BehavMap**  
 reference "EyeXFramework.Forms"  
 delete the constructor  
