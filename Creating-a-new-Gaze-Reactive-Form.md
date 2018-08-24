@@ -59,6 +59,4 @@ The OnGazeChangeBTColour changes the backcolor of the button currently being loo
 open the initializecomponent method and you should add this line near the top  
 `this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`  
 resulting in the to something looking like  
-`this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));  
-            this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`
+![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  
