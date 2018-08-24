@@ -19,10 +19,11 @@ delete the constructor
 and add these line of code  
 `  
         int buttonClickDelay = 500;
+
         private void connectBehaveMap()
         {
             eyeXHost.Connect(bhavFORMMap);
-
+            connectBehaveMap();
             setupMap();
             setupErrorWindowMap();
         }
