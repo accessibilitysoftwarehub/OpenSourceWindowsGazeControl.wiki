@@ -13,7 +13,7 @@ and call the method connectBehaveMap(); _this will create an error as we have no
 ![NewPageInstruction1](https://i.imgur.com/NQ6BJuV.png)  
 Open the designer .cs and scroll all the way down to the bottom
 add this line "private EyeXFramework.Forms.BehaviorMap bhavFORMMap;" rename it however you like.  
-![DesignerVariable](https://i.imgur.com/4a78TOK.png)  
+[![DesignerVariable](https://i.imgur.com/4a78TOK.png)  ](https://i.imgur.com/4a78TOK.png)
   
 **in the BehavMap**  
 reference "EyeXFramework.Forms"  
