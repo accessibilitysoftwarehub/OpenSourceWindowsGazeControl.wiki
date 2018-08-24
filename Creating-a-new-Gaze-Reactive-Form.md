@@ -60,5 +60,5 @@ open the initializecomponent method and you should add this line near the top
 `this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`  
 resulting in the to something looking like  
 `this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ErrorWindow));  
             this.bhavErrorWindowMap = new EyeXFramework.Forms.BehaviorMap(this.components);`
