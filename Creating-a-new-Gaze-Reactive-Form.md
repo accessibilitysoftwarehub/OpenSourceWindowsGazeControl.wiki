@@ -17,7 +17,7 @@ add this line "private EyeXFramework.Forms.BehaviorMap bhavFORMMap;" rename it h
 reference "EyeXFramework.Forms"  
 delete the constructor  
 and add these line of code  
-`
+`  
         int buttonClickDelay = 500;
 
         private void connectBehaveMap()
