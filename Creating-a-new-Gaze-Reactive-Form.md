@@ -50,7 +50,7 @@ and add these line of code
             }
         }
 ```  
-![BhavMap](https://i.imgur.com/bxfmupS.png)  
+[![BhavMap](https://i.imgur.com/bxfmupS.png)](https://i.imgur.com/bxfmupS.png)  
 replace "bhavFORMMap" and "setupFORMMap()" with what you named your variable after.  
 
 the setupMap() is typically used for controls that are persistent throughout the form.  
