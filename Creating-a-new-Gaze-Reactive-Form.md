@@ -4,7 +4,7 @@ for the second form name is the same as the first one but add ".BehavMap" at the
 example: form1.cs and form1.BehavMap.cs  
 _Note: If you get a designer.cs in your BehavMap. Delete it as it will cause errors_
   
-**in the original form**  
+## **In the original form**  
 reference "EyeXFramework.Forms"  
 add the private static variable "FormsEyeXHost eyeXHost"  
 add a parameter for it in the constructor and initialize the variable with the passed in argument  
@@ -25,7 +25,7 @@ Rename "ErrorWindow" on the 2nd line and "bhavErrorWindowMap" on the 3rd line ac
 resulting in the to something looking like  
 [![DesignerInitComponent](https://i.imgur.com/OWxL1q7.png)  ](https://i.imgur.com/OWxL1q7.png)  
   
-**in the BehavMap**  
+## **In the BehavMap**  
 reference "EyeXFramework.Forms"  
 delete the constructor  
 and add these line of code  
