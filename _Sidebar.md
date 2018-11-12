@@ -7,6 +7,7 @@
     * **[Creating New Gaze Reactive Form](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-new-Gaze-Reactive-Form)**
     * **[State Manager](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/State-Manager)**
     * **[Smoother](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Fixation-Smoother)**
+    * **[Settings Variables](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Settings-Variables)**
     *  **[Classes](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[CustomFixationDataStream](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
         * **[FixationDetection](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
