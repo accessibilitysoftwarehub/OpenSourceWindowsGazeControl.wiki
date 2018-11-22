@@ -8,6 +8,7 @@
     * **[State Manager](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/State-Manager)**
     * **[Smoother](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Fixation-Smoother)**
     * **[Settings Variables](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Settings-Variables)**
+* **[Hardware](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Hardware)**
     *  **[Classes](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[CustomFixationDataStream](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
         * **[FixationDetection](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
