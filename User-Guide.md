@@ -74,8 +74,6 @@ The time it takes to cancel an action when not looking at the screen.
 Returns all the settings to default.
 * AutoStart  
 When selected Auto-start is enabled and the GazeToolBar will start when your computer turns on.
-* Sticky Left Click  
-When selected the Left Click task stays activated, very useful for navigating.
 
 
 ### Zoom Settings
@@ -104,7 +102,12 @@ The Microphone by default is not added to the the Toolbar.
 ### Cross-Hair Settings
 ![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_CrosshairSetttings.png)
 
-Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected.
-* Feedback  
-When selected displays a crosshair after a action has been selected. When not selected only displays the crosshair once the zoom window has appeared.
+Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected. Move the track bar along to view the different options
 
+
+
+
+
+# Troubleshooting
+### Settings unable to save
+This can happen if your toolbar does not have the proper permissions for the save file. If you encounter this, exit the toolbar and reopen it by left clicking on the shortcut and selecting 'run as administrator'. This should give you the correct permissions.
