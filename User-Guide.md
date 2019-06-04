@@ -19,7 +19,19 @@ The GazeToolBar allows you to control a Windows computer using only your eyes an
 4. Create a profile and calibrate the eye tracker so it knows exactly where you are looking.
 ![Creating a Profile](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/Gifs/CreateingAProfile.gif)
 5. Download the [GazeToolBar](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/releases) and install it.
-6. Run the GazeToolBar.
+You will probably have the following warnings come up during installation. This is normal and expected.
+
+6. If the windows warning comes up, click 'more info'. This will reveal a new button near the bottom labeled 'run anyway' click this and the installation will continue.
+
+![Windows secure](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/windows%20Secure.png)
+![Windows secure 2](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/windows%20Secure2.png)
+
+7. Your antivirus may also raise a warning during installation. This is because we are not a formally registered software company. Once again, we expect this. Click 'allow this file' and confirm. Installation should finish without problems.
+
+![Antivirus](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/antivirus.png)
+![Antivirus 2](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/antivirus2.png)
+
+8. Run the GazeToolBar.
 
 # User Interface
 The GazeToolBar is what allows you to access and use your computer with gaze control.  
