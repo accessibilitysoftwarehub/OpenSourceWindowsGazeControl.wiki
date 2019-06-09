@@ -1,18 +1,10 @@
 # Creating a Installer for the GazeToolBar
 
-1. From Git checkout the install branch.
-2. Merge in any changes from the master branch.
-3. In the GazeToolbar project properties -> security, make sure "Click Once security settings" are *not* enabled
-4. In the GazeToolbar app.manifest change uiAccess=False to uiAccess=True
-5. Build the GazeToolbar project.
-6. Open the "Developer command prompt for VS2015" and navigate to your local repo -> GazeToolbar -> Bin -> Debug
-7. Run the command "signtool.exe sign /t http://timestamp.verisign.com/scripts/timstamp.dll /f "<<cert-name>>.p12" /p <<cert_password>>  /d GazeToolBar.exe GazeToolBar.exe
-8. Download & install [Click Team Install creator 2](https://www.clickteam.com/install-creator-2).
-9. [Download and open this file with Install Creator](https://drive.google.com/file/d/14oGM8BPHyNV40V0J6cOFFuEOcU1WOjG8/view?usp=sharing)
-10. Change the source directory to the location of your local repo -> GazeToolbar -> Bin -> Debug
-11. In the build tab, click build
+The GazeToolBar uses the WiX toolset to create an installer. The toolset can be downloaded here https://wixtoolset.org/releases/ along with extensions for visual studio. The tool can be complex at first but there is extensive documentation and tutorials for it online. Since the project has already been setup you only need to right click on the installer inside the solution explorer of visual studio and click build.
 
+![GazeToolBar Image](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/buildWiX.png)
 
+Once built you can find the installer in your local repository -> SetupProject1 ->bin -> Debug -> SetupProject1.msi
 
 
 
