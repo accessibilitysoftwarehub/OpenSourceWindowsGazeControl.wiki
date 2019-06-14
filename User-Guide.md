@@ -23,13 +23,13 @@ You will probably have the following warnings come up during installation. This 
 
 6. If the windows warning comes up, click 'more info'. This will reveal a new button near the bottom labeled 'run anyway' click this and the installation will continue.
 
-![Windows secure](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/windows%20Secure.png)
-![Windows secure 2](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/windows%20Secure2.png)
+![Windows secure](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/windows%20Secure.png)
+![Windows secure 2](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/windows%20Secure2.png)
 
 7. Your antivirus may also raise a warning during installation. This is because we are not a formally registered software company. Once again, we expect this. Click 'allow this file' and confirm. Installation should finish without problems.
 
-![Antivirus](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/antivirus.png)
-![Antivirus 2](https://raw.githubusercontent.com/Clairert/accessibilitySoftwareDemo/master/Wiki_Images/antivirus2.png)
+![Antivirus](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/antivirus.png)
+![Antivirus 2](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/antivirus2.png)
 
 8. Run the GazeToolBar.
 
