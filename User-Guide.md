@@ -121,8 +121,6 @@ Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when on
 
 
 # Troubleshooting
-### Settings unable to save
-This can happen if your toolbar does not have the proper permissions for the save file. If you encounter this, exit the toolbar and reopen it by left clicking on the shortcut and selecting 'run as administrator'. This should give you the correct permissions.
 
 ### Warnings came up during installation.
 This is a student created program, we do not have the resources to get certificates on our programs. Because of this, Windows and/or your anti-virus may ask you to confirm you want this software installed. This is perfectly normal, just select yes and the software will install normally.
