@@ -59,14 +59,11 @@ You can control your computer using gaze control by following a two step procedu
 5. KeyBoard  
    Focusing your gaze on the KeyBoard action will cause a Keyboard to appear on the screen, This Keyboard is controlled by focusing your gaze on the different keys.
 There are four different keyboards to use. Click on the shift, abc, and 123 buttons to toggle between them.
-![First Keyboard option](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/KeyboardOne.png)
-![Capital Keyboard](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/KeyboardTwo.png)
-![Number keyboard](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/KeyboardThree.png)
-![Function Keyboard](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/KeyboardFour.png)
+![First Keyboard option](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/Gifs/Typing.gif)
 
 
 You can also change the position of the keyboard by clicking on the arrow button below the enter key.
-![Upper screen keyboard](https://github.com/Clairert/accessibilitySoftwareDemo/blob/master/Pictures/ToolbarImages/KeyboardFive.png)
+![Upper screen keyboard](https://raw.githubusercontent.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/master/Wiki_Images/User_Guide_Images/KeyboardFive.png)
 
 
 6. Settings  
