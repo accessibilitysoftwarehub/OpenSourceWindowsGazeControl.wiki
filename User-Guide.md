@@ -71,7 +71,7 @@ You can also change the position of the keyboard by clicking on the arrow button
 
 # Settings
 ### General Settings
-![General Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_GeneralSettings.png)  
+![General Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GeneralSettings.png)  
 
 The GazeToolBar Settings allow you to change the time it takes to fixate on a target.
 
@@ -96,20 +96,20 @@ The Size of the Window that appears when one of the click tasks is activated.
 The amount the window zooms in when a task is activated.
 
 ### Shortcut Settings
-![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_ShortCutSettings.png)
+![Shortcut Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/ShortcutKeys.png)
 
 Allows you to specify a key / switch that will activate an action.  
 The microphone is slightly different and intended to work with speech recognition software such as [dragon naturally speaking](https://www.nuance.com/dragon/business-solutions/accessibility-solutions-for-business.html), A key can be assigned to turn the software on and off.
 
 ### Rearrange Settings
-![Rearrange Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_RearrangeSettings.png)
+![Rearrange Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/RearrangeToolbar.png)
 
 Allows you to Rearrange the layout of the Gaze-Toolbar functions as you wish.  
 All of the Functions are able to be moved or removed. Settings however cannot be removed.  
 The Microphone by default is not added to the the Toolbar.
 
 ### Cross-Hair Settings
-![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/GazeToolBar_CrosshairSetttings.png)
+![Cross-Hair Settings](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/blob/master/Wiki_Images/User_Guide_Images/Crosshairs.png)
 
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected. Move the track bar along to view the different options
 
