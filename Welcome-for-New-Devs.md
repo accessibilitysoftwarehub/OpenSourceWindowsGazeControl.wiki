@@ -1,4 +1,4 @@
-#Welcome
+# Welcome
 Welcome to the Accessibility Software Project. Here is some information about the current state of the project.
 * The latest release of the project was version 2.0 in June 2019
 * The accessibility website is here: https://accessibilitysoftwarehub.github.io/
