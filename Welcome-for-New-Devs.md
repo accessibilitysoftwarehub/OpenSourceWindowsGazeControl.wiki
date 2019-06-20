@@ -6,11 +6,11 @@ Welcome to the Accessibility Software Project. Here is some information about th
 
 ## State Manager:
 The state manager is not very well commented but here is a quick overview of how it works:
-* A timer ticks every millisecond.
-* UpdateState will run checking the current system flag to see if anything has changed and update the current state.
-** if a button has been pushed it will change the flag to actionToPerform
-** If action has finished it will change to waiting state.
-*DoAction will then run. This will call the corresponding mouse click in the virtual mouse class.
+1. A timer ticks every millisecond.
+2. UpdateState will run checking the current system flag to see if anything has changed and update the current state.
+* if a button has been pushed it will change the flag to actionToPerform
+* If action has finished it will change to waiting state.
+3. DoAction will then run. This will call the corresponding mouse click in the virtual mouse class.
 
 
 ## Settings page:
