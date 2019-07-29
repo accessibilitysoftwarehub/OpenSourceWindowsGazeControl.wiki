@@ -124,7 +124,7 @@ The actual scrolling is run by a timer called scrollStepTimer, on its elapse eve
 
 **Purpose:** Zooms in on an area of the screen for precised clicking
 
-**How it works:** The ZoomLens is a windows form which is used to create a magnified portion of the screen and translates the user's gaze into accurate on-screen coordinates. The magnified arean is based on where the user has gazed, the user can then gaze on the zoomed-in form and the coordinates are translated back to the original desktop coordinates. This class can also reposition itself to account for edges and corners of the screen. It detects when the user is looking near an edge and will reposition the zoomed in area and window to prevent the window going off screen and to allow the user to click on the very edge of the screen.
+**How it works:** The ZoomLens is a windows form which is used to create a magnified portion of the screen and translates the user's gaze into accurate on-screen coordinates. The magnified area is based on where the user has gazed, the user can then gaze on the zoomed-in form and the coordinates are translated back to the original desktop coordinates. This class can also reposition itself to account for edges and corners of the screen. It detects when the user is looking near an edge and will reposition the zoomed in area and window to prevent the window going off screen and to allow the user to click on the very edge of the screen.
 
 ---
 
