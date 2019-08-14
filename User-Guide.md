@@ -7,7 +7,7 @@ The aim of this software is to make IT accessible to those who cannot use comput
 ### Notes
 * Mac and Linux are not supported.
 
-* The eye tracker is designed to work with glasses and contact lenses but you may find varying results dependent on the glasses. Please see the Eye tracker support page if you have any issues.
+* The eye tracker is designed to work with glasses and contact lenses but you may find varying gaze tracking accuracy dependent on the type of glasses you use. Please see the Eye tracker support page if you have any issues.
 
 # [Demo Video](https://www.youtube.com/embed/ZW5kHXHD29o)
 
