@@ -24,6 +24,7 @@ The settings page is currently a mess. More details are [here](https://github.co
 * Default settings are saved in program.cs
 * If you are changing default settings then you need to delete the file with your saved settings before they will take effect.
 * Use OBS to screen capture. A lot of the other ones would stop responsiveness with the eye tracker.
+* We are currently using the word 'TESTINGVARIABLE' in comments to indicate where variables have been hardcoded for testing and need to be deleted later.
 
 
 ## Install instructions:
