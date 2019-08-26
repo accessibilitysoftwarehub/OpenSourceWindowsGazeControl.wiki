@@ -11,6 +11,7 @@ On opening the keys are all resized and renamed to fit properly on screen.
 KeyboardView is a variable that controls which slot in the list will be displayed. When a button is pressed the keyboard will send string into SendKeys.
 When the abc button is pressed it changes the value of keyboardView and reassigns all the buttons to show the string within the next slot of the list.
 
+**Note:** The labels on the buttons displayed in the designer are not necessarily correct on runtime. They are all overwritten on form_load. if you are planning on changing the order of buttons do this through the actual code not the designer. There are comments on the page indicating the rows and are correctly ordered so it shouldn't cause too much of a problem.
 
 ## Method Descriptions
 
