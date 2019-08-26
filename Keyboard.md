@@ -1,9 +1,9 @@
 ## General Information
-**Name: ** Keyboard
-**Description: ** Keyboard displayed on screen and uses button pressing to send key choices to be used by the system.
-**Purpose: **  Accepts user input on keyboard and sends it to the system as sendKeys.
+**Name:** Keyboard
+**Description:** Keyboard displayed on screen and uses button pressing to send key choices to be used by the system.
+**Purpose:**  Accepts user input on keyboard and sends it to the system as sendKeys.
 
-**Full Description: ** The form contains lists of strings for each button on the keyboard. With an exception for the buttons that will not change between keyboards. Each list of strings is assigned a corresponding button on the keyboard.
+**Full Description:** The form contains lists of strings for each button on the keyboard. With an exception for the buttons that will not change between keyboards. Each list of strings is assigned a corresponding button on the keyboard.
 Buttons such as Space, backspace, tab and such do not change as they are visible on all keyboards.
 On opening the keys are all resized and renamed to fit properly on screen.
 KeyboardView is a variable that controls which slot in the list will be displayed. When a button is pressed the keyboard will send string into SendKeys.
