@@ -1,6 +1,8 @@
 ## General Information
 **Name:** Keyboard
+
 **Description:** Keyboard displayed on screen and uses button pressing to send key choices to be used by the system.
+
 **Purpose:**  Accepts user input on keyboard and sends it to the system as sendKeys.
 
 **Full Description:** The form contains lists of strings for each button on the keyboard. With an exception for the buttons that will not change between keyboards. Each list of strings is assigned a corresponding button on the keyboard.
