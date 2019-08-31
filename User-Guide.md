@@ -119,3 +119,6 @@ Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when on
 
 ### Warnings came up during installation.
 This is a student created program, we do not have the resources to get certificates on our programs. Because of this, Windows and/or your anti-virus may ask you to confirm you want this software installed. This is perfectly normal, just select yes and the software will install normally.
+
+### Settings page displaying incorrectly.
+We have become aware that there is a minor issue with the settings page displaying wrong on certain resolutions and laptops. We are currently working on finding a solution. If you encounter the problem, you can change the resolution of your computer to 1280x1024 and it should display correctly.
