@@ -112,6 +112,8 @@ The Microphone by default is not added to the the Toolbar.
 Allows you to select from a range of Cross-Hairs. The Cross-Hair appears when one of the tasks is selected. Move the track bar along to view the different options
 
 
+# Exiting
+You can exit the gazetoolbar by entering the hidden icons menu on the taskbar. RightClick on the gazetoolbar icon and select close. This can be done with either your mouse or using the toolbar itself.
 
 
 
