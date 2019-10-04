@@ -11,4 +11,4 @@
 
 ## Method Descriptions
 
-** Each variable has a get and set method. The get from Frequency and Word is used to calculate distance. The CurrentDistance is updated when a new word is being typed.
+**Each variable has a get and set method. The get from Frequency and Word is used to calculate distance. The CurrentDistance is updated when a new word is being typed.
